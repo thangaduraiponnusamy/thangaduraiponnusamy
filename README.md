@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=4F46E5&center=true&vCenter=true&width=600&lines=Building+reliable+cloud+platforms;CI%2FCD+%C2%B7+Kubernetes+%C2%B7+Infrastructure+as+Code;Creator+of+myops.in+and+AppsWatch" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=4F46E5&center=true&vCenter=true&width=600&lines=Building+reliable+cloud+platforms;CI%2FCD+%C2%B7+Kubernetes+%C2%B7+Infrastructure+as+Code;Creator+of+myops.in+and+OpsWatch" alt="Typing intro">
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
       I design CI/CD pipelines, cloud platforms and automation that keep services fast, safe and reliable.
       <br><br>
       &#9656; Building <a href="https://myops.in"><b>myops.in</b></a><br>
-      &#9656; Maintaining <a href="https://github.com/thangaduraiponnusamy/AppsWatch"><b>AppsWatch</b></a><br>
+      &#9656; Maintaining <a href="https://github.com/thangaduraiponnusamy/OpsWatch"><b>OpsWatch</b></a><br>
       &#9656; Open to collaboration on DevOps and SRE tooling
     </td>
     <td width="40%" valign="top">
@@ -48,8 +48,8 @@
       <a href="https://myops.in"><img src="assets/badge-visit.svg" alt="Visit myops.in"></a>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/AppsWatch.svg" width="48" height="48" alt="AppsWatch logo" align="left">
-      <h3><a href="https://github.com/thangaduraiponnusamy/AppsWatch">AppsWatch</a></h3>
+      <img src="assets/OpsWatch.svg" width="48" height="48" alt="OpsWatch logo" align="left">
+      <h3><a href="https://github.com/thangaduraiponnusamy/OpsWatch">OpsWatch</a></h3>
       Self-hosted uptime and status monitoring for websites, APIs and servers.
       <br><br>
       &#10003; HTTP, ping, port, DNS, Docker checks<br>
@@ -58,7 +58,7 @@
       &#10003; Multi-team, roles, audit log<br>
       &#10003; One Docker image on GHCR
       <br><br>
-      <a href="https://github.com/thangaduraiponnusamy/AppsWatch"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repo"></a>
+      <a href="https://github.com/thangaduraiponnusamy/OpsWatch"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repo"></a>
     </td>
   </tr>
 </table>
