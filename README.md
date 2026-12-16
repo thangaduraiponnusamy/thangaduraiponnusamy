@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=4F46E5&center=true&vCenter=true&width=600&lines=Building+reliable+cloud+platforms;CI%2FCD+%C2%B7+Kubernetes+%C2%B7+Infrastructure+as+Code;Creator+of+myops.in+and+OpsWatch" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?Afont=Inter&weight=600&size=20&duration=3000&pause=800&color=4F46E5&center=true&vCenter=true&width=600&lines=Building+reliable+cloud+platforms;CI%2FCD+%C2%B7+Kubernetes+%C2%B7+Infrastructure+as+Code;Creator+of+myops.in+and+OpsWatch" alt="Typing intro">
 </p>
 
 <p align="center">
